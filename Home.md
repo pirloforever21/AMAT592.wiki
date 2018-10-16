@@ -16,9 +16,15 @@ How to install packages: https://www.jetbrains.com/help/pycharm/installing-unins
 
 Packages we need are: numpy, matplotlib, jupyter, torch, torch-vision.
 
-After everything installed, in the bottom left corner of PyCharm main screen, go to Terminal
+Download codes and dataset from this GitHub repository. Unzip everything. Drag them into PyCharm project.
 
-Type in {jupyter notebook}
+After everything prepared, in the bottom left corner of PyCharm main screen, go to Terminal.
+
+Type in **jupyter notebook**
+
+Now you are good to go! Have fun coding!
+
+
 
 More info: http://cs231n.stanford.edu/
 - How to use Google Compute Engine
