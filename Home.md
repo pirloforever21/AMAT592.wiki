@@ -18,7 +18,7 @@ Packages we need are: numpy, matplotlib, jupyter, torch, torch-vision.
 
 After everything installed, in the bottom left corner of PyCharm main screen, go to Terminal
 
-Type in $jupyter notebook$
+Type in {jupyter notebook}
 
 More info: http://cs231n.stanford.edu/
 - How to use Google Compute Engine
