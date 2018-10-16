@@ -1,6 +1,18 @@
 Welcome to the AMAT592 wiki!
 
-More info http://cs231n.stanford.edu/
+Download and install Python 3 at https://www.python.org/
+
+Remember the location of installation!
+
+Download and install PyCharm at https://www.jetbrains.com/pycharm/
+
+How to creat your project: https://www.jetbrains.com/help/pycharm/creating-and-running-your-first-python-project.html
+
+![](https://www.jetbrains.com/help/img/idea/2018.2/py_create_project.png)
+
+Base Interpreter is where your Python 3 installed!
+
+More info: http://cs231n.stanford.edu/
 - How to use Google Compute Engine
 - Vivid Graph on Convolution and Backpropagation
 
