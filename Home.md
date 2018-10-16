@@ -6,11 +6,19 @@ Remember the location of installation!
 
 Download and install PyCharm at https://www.jetbrains.com/pycharm/
 
-How to creat your project: https://www.jetbrains.com/help/pycharm/creating-and-running-your-first-python-project.html
+How to create your project: https://www.jetbrains.com/help/pycharm/creating-and-running-your-first-python-project.html
 
 ![](https://www.jetbrains.com/help/img/idea/2018.2/py_create_project.png)
 
 Base Interpreter is where your Python 3 installed!
+
+How to install packages: https://www.jetbrains.com/help/pycharm/installing-uninstalling-and-upgrading-packages.html
+
+Packages we need are: numpy, matplotlib, jupyter, torch, torch-vision.
+
+After everything installed, in the bottom left corner of PyCharm main screen, go to Terminal
+
+Type in $jupyter notebook$
 
 More info: http://cs231n.stanford.edu/
 - How to use Google Compute Engine
