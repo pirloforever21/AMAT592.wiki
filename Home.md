@@ -14,7 +14,7 @@ Base Interpreter is where your Python 3 installed!
 
 How to install packages: https://www.jetbrains.com/help/pycharm/installing-uninstalling-and-upgrading-packages.html
 
-Packages we need are: numpy, matplotlib, jupyter, torch, torch-vision.
+Packages we need are: numpy, matplotlib, jupyter, Pillow, torch, torch-vision.
 
 Download codes and dataset from this GitHub repository. Unzip everything. Drag them into PyCharm project.
 
